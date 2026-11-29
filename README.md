@@ -97,6 +97,7 @@
 
 - [**TradingView Lightweight Charts**](https://www.tradingview.com/lightweight-charts/) — TypeScript. Chart types: candlestick, bar, line, area, histogram. License: Apache-2.0.
 - [**TechanJS**](https://techanjs.org/) — D3.js-based technical analysis. Chart types: candlestick, OHLC, line, area, volume, MACD, RSI, EMA, SMA, Bollinger Bands, stochastic. License: MIT.
+- [**StockSharp JS Trading Charts**](https://github.com/StockSharp/JS-Charts) — JavaScript/TypeScript canvas trading charts with bid/ask footprint, volume profile, TPO, and on-chart order editing. License: StockSharp EULA.
 - [**d3fc**](https://d3fc.io/) — D3.js-based financial charting components. SVG/Canvas/WebGL rendering. Chart types: candlestick, OHLC, waterfall, waterfall 3D. License: MIT.
 
 ---
